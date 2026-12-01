@@ -2,10 +2,17 @@
 
 A five-letter word guessing game for the school tech festival. Windows desktop app (Electron), fully offline.
 
+## Download
+
+**[Download FiveLetters.exe](https://github.com/K1nzoSec/fiveletters/releases/latest/download/FiveLetters.exe)** (Windows 10/11, 64-bit, about 106 MB)
+
+Or see all versions on the [Releases page](https://github.com/K1nzoSec/fiveletters/releases).
+
 ## Play
 
-Copy `release/FiveLetters.exe` to any Windows PC and double-click it. No install needed.
-The first start takes a few seconds while it unpacks.
+Double-click `FiveLetters.exe`. No install needed. The first start takes a few seconds while it unpacks.
+If Windows shows a blue "Windows protected your PC" box, click **More info → Run anyway**
+(the app is not code-signed).
 
 - Type a word, press **Enter**. 6 tries.
 - Green: right letter, right spot. Gold: in the word, wrong spot. Gray: not in the word.
